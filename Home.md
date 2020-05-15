@@ -1,0 +1,2 @@
+Welcome to the codes wiki!
+I'm a novice in programming. This respository is for me to explore programming and to share what I have learnt. I am currently doing CS50 problem sets. Hopefully we can learn together.
